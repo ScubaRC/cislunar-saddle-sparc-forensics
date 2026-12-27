@@ -30,8 +30,8 @@ import numpy as np
 from scipy.interpolate import RegularGridInterpolator
 from scipy.optimize import brentq, minimize_scalar
 
-BASE_DIR = Path("/root/.gemini/antigravity/brain/ab3a1253-d3f8-4391-a963-5dfa361bc31a")
-WORK_DIR = BASE_DIR / "scratch" / "g_four_skill_pipeline"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+WORK_DIR = REPO_ROOT / "data"
 
 C_LIGHT = 299792458.0
 G_SI = 6.67430e-11

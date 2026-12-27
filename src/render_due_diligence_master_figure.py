@@ -26,8 +26,8 @@ import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
 import numpy as np
 
-BASE_DIR = Path("/root/.gemini/antigravity/brain/ab3a1253-d3f8-4391-a963-5dfa361bc31a")
-WORK_DIR = BASE_DIR / "scratch" / "g_four_skill_pipeline"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+WORK_DIR = REPO_ROOT / "data"
 
 C_LIGHT = 299792458.0
 KPC_M = 3.08567758149e19
@@ -242,7 +242,8 @@ def main() -> None:
     ax_d.grid(True, ls=":", alpha=0.45)
     ax_d.legend(loc="upper left", fontsize=6.9, framealpha=0.95)
 
-    out_png = BASE_DIR / "four_skill_pipeline_on_G_sheet.png"
+    out_png = REPO_ROOT / "figures" / "four_skill_pipeline_on_G_sheet.png"
+    out_png.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out_png, dpi=240)
     plt.close(fig)
     print(f"Saved {out_png}")
