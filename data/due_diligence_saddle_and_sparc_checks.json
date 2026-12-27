@@ -1,0 +1,77 @@
+{
+  "gas_dominated_sparc_test_zero_ML_dependence": {
+    "n_gas_dominated_galaxies": 50,
+    "n_gas_dominated_points": 286,
+    "blind_fitted_a_star_gas_only_m_s2": 8.8358e-11,
+    "zero_param_planck_cH0_2pi_m_s2": 1.0422e-10,
+    "zero_param_shoes_cH0_2pi_m_s2": 1.1294e-10,
+    "rms_gas_only_fit_dex": 0.1478,
+    "rms_gas_only_zero_param_planck_dex": 0.1513,
+    "rms_gas_only_zero_param_shoes_dex": 0.1554
+  },
+  "stellar_ML_sensitivity_sweep": [
+    {
+      "Y_disk_Msun_Lsun": 0.35,
+      "fitted_a_star_m_s2": 1.7261e-10,
+      "rms_dex": 0.1439
+    },
+    {
+      "Y_disk_Msun_Lsun": 0.5,
+      "fitted_a_star_m_s2": 1.1603e-10,
+      "rms_dex": 0.1327
+    },
+    {
+      "Y_disk_Msun_Lsun": 0.65,
+      "fitted_a_star_m_s2": 8.4222e-11,
+      "rms_dex": 0.1343
+    }
+  ],
+  "ephemeris_and_galactic_saddle_shift_budget": {
+    "two_body_sun_earth_null_km": 258809.36,
+    "saddle_transverse_gamma_s_minus2": 2.3033e-11,
+    "saddle_axial_2gamma_s_minus2": 4.6066e-11,
+    "full_moon_shifted_null_km": 259066.66,
+    "full_moon_axial_shift_km": 257.3,
+    "quarter_moon_transverse_shift_km": 821.8,
+    "venus_conjunction_max_axial_shift_km": 4.02,
+    "jupiter_opposition_max_axial_shift_km": 6.97,
+    "milky_way_g_MW_m_s2": 1.9e-10,
+    "SEP_violating_milky_way_offset_axial_m": 4.12,
+    "SEP_violating_milky_way_offset_transverse_m": 8.25,
+    "GR_plus_CDM_milky_way_offset_m": 0.0
+  },
+  "saddle_3d_multigrid_aqual_and_qumond_pde": {
+    "multigrid_boxes_m": [
+      128.0,
+      32.0,
+      12.0,
+      6.0
+    ],
+    "finest_grid_step_m": 0.25,
+    "aqual_rel_pde_residuals_128_32_12_6m": [
+      0.0002441,
+      4.719e-05,
+      9.434e-06,
+      1.811e-07
+    ],
+    "qumond_rel_pde_residuals_128_32_12m": [
+      9.824e-07,
+      3.133e-08,
+      3.258e-08
+    ],
+    "max_numerical_curl_s_minus2": 2.068e-25,
+    "newtonian_2m_gradiometer_baseline_m_s2": 9.2132e-11,
+    "peak_2m_anomalous_diff_accel_aqual_m_s2": 1.667e-11,
+    "peak_2m_anomalous_diff_accel_qumond_m_s2": 1.2792e-11,
+    "aqual_anomalous_boost_over_newton_2m_ratio": 0.181,
+    "qumond_anomalous_boost_over_newton_2m_ratio": 0.139,
+    "dx0375_vs_dx0250_mesh_convergence_diff_pct": 3.63,
+    "rms_phantom_divergence_in_bubble_collar_aqual_s_minus2": 1.4072e-11,
+    "rms_phantom_divergence_in_bubble_collar_qumond_s_minus2": 1.4472e-11,
+    "gr_plus_cdm_phantom_divergence_s_minus2": 0.0,
+    "lisa_pathfinder_asd_m_s2_rtHz": 1e-15,
+    "single_flyby_SNR_aqual_at_5m_s": 14540.4,
+    "single_flyby_SNR_qumond_at_5m_s": 11540.3,
+    "single_flyby_SNR_aqual_at_1m_s": 32513.4
+  }
+}
