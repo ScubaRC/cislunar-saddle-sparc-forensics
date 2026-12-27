@@ -7,6 +7,8 @@ authors:
     affiliation: "Scuba Research Collective (ScubaRC)"
 title: "De-Squashing the 1D Potential Shadow of Gravity: Zero-Parameter SPARC Horizon Forensics, 3D Non-Linear Cislunar Saddle Gradiometry, and an Eight-Theorem Lean 4 Verification Suite"
 version: 1.0.0
+doi: "10.5281/zenodo.25677665"
+url: "https://github.com/ScubaRC/cislunar-saddle-sparc-forensics"
 date-released: 2026-12-27
 license: MIT
 keywords:

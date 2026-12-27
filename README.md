@@ -1,6 +1,9 @@
 # De-Squashing the 1D Potential Shadow of Gravity: Zero-Parameter SPARC Horizon Forensics, 3D Non-Linear Cislunar Saddle Gradiometry, and an Eight-Theorem Lean 4 Verification Suite
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677665.svg)](https://doi.org/10.5281/zenodo.25677665)
+
 **Author:** Timothy E. Herbin — *Scuba Research Collective (ScubaRC)* · ORCID: [0009-0003-3707-1216](https://orcid.org/0009-0003-3707-1216)
+**Zenodo DOI:** [`10.5281/zenodo.25677665`](https://doi.org/10.5281/zenodo.25677665) (Concept DOI: [`10.5281/zenodo.25677664`](https://doi.org/10.5281/zenodo.25677664))
 
 **Companion ScubaRC Gravity Program Archives:**
 - Macroscopic `Big-G` Forensics & Lattice-Held `88Sr` Rotor: [`10.5281/zenodo.25665842`](https://doi.org/10.5281/zenodo.25665842) / [`10.5281/zenodo.25665344`](https://doi.org/10.5281/zenodo.25665344)
