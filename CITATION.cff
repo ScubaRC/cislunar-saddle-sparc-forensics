@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this software, formal verification suite, or preprint, please cite it as below."
+message: "If you use these SPARC residual scripts or 3D cislunar saddle PDE solvers, please cite this repository as below."
 authors:
   - family-names: "Herbin"
     given-names: "Timothy E."
     orcid: "https://orcid.org/0009-0003-3707-1216"
     affiliation: "Scuba Research Collective (ScubaRC)"
-title: "De-Squashing the 1D Potential Shadow of Gravity: Zero-Parameter SPARC Horizon Forensics, 3D Non-Linear Cislunar Saddle Gradiometry, and an Eight-Theorem Lean 4 Verification Suite"
+title: "Gas-Rich SPARC Rotation-Curve Constraints on Local Modified-Gravity Interpolations and 3D Gradiometry Modeling of the Earth–Sun Gravitational Saddle"
 version: 1.0.0
 doi: "10.5281/zenodo.25677665"
 url: "https://github.com/ScubaRC/cislunar-saddle-sparc-forensics"
@@ -15,9 +15,8 @@ keywords:
   - gravitation
   - SPARC galaxies
   - radial acceleration relation
+  - Cassini quadrupole constraint
   - cislunar gravitational saddle
   - AQUAL
   - QUMOND
-  - Strong Equivalence Principle
   - laser gradiometry
-  - Lean 4 formal verification

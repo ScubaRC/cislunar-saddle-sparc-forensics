@@ -1,4 +1,4 @@
-name: Verify SPARC Audit, 3D Saddle PDE & Lean 4 Proofs
+name: Verify SPARC Constraints, 3D Saddle PDE & Auxiliary Checks
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  verify-sparc-pde-and-proofs:
+  verify-sparc-and-saddle-pde:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -17,10 +17,11 @@ jobs:
       - name: Install uv
         uses: astral-sh/setup-uv@v4
 
-      - name: Run SPARC Audit, 4-Level 3D AQUAL/QUMOND Saddle PDE & Master Figure
+      - name: Run SPARC Audit, Cassini-Knee Pinch, 3D AQUAL/QUMOND Saddle PDE & Summary Figure
         run: |
-          uv run src/run_4skill_sparc_g_audit.py
+          uv run src/run_sparc_rar_gas_audit.py
           uv run src/solve_aqual_saddle_and_sparc_checks.py
+          uv run src/audit_cassini_pinch_and_saddle_targeting.py
           uv run src/render_due_diligence_master_figure.py
 
       - name: Install Lean 4 via elan
@@ -30,12 +31,12 @@ jobs:
           $HOME/.elan/bin/elan toolchain install leanprover/lean4:v4.34.1 || $HOME/.elan/bin/elan toolchain install stable
           $HOME/.elan/bin/elan default leanprover/lean4:v4.34.1 || $HOME/.elan/bin/elan default stable
 
-      - name: Kernel-check all 8 Lean 4 theorems and forbid sorryAx
+      - name: Check auxiliary Lean 4 algebraic identities with -DwarningAsError=true and #print axioms
         run: |
           lean --version
-          OUT=$(lean lean/VacuumStiffnessSaddleTheorems.lean 2>&1)
+          OUT=$(lean -DwarningAsError=true lean/VacuumStiffnessSaddleTheorems.lean 2>&1) || { echo "$OUT"; exit 1; }
           echo "$OUT"
-          if echo "$OUT" | grep -q "sorryAx"; then
+          if echo "$OUT" | grep -Eq "sorryAx|uses 'sorry'"; then
             echo "ERROR: sorryAx detected in VacuumStiffnessSaddleTheorems.lean!"
             exit 1
           fi

@@ -1,6 +1,6 @@
 \documentclass[10pt,twocolumn]{article}
 
-\usepackage[letterpaper,margin=0.64in,columnsep=0.22in]{geometry}
+\usepackage[letterpaper,margin=0.63in,columnsep=0.22in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb,amsthm,bm}
 \usepackage{mathptmx}
@@ -18,7 +18,7 @@
 \DeclareRobustCommand{\hbar}{{\mathchar'26\mkern-9muh}}
 
 \captionsetup{font=small,labelfont=bf,skip=4pt}
-\setlength{\parskip}{1.8pt}
+\setlength{\parskip}{1.6pt}
 \setlength{\parindent}{1em}
 \emergencystretch=1.5em
 
@@ -26,8 +26,8 @@
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\footnotesize\textit{De-Squashing the 1D Potential Shadow of Gravity: SPARC \& 3D Cislunar Saddle Airlock}}
-\fancyhead[R]{\footnotesize\textit{ScubaRC Technical Preprint --- December 2026}}
+\fancyhead[L]{\footnotesize\textit{Gas-Rich SPARC Interpolation Constraints \& 3D Earth--Sun Saddle Gradiometry}}
+\fancyhead[R]{\footnotesize\textit{Numerical Study --- December 2026}}
 \fancyfoot[C]{\footnotesize\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 
@@ -35,25 +35,23 @@
 
 \twocolumn[{
 \begin{center}
-{\LARGE\bfseries De-Squashing the 1D Potential Shadow of Gravity: Zero-Parameter SPARC Horizon Forensics, 3D Non-Linear Cislunar Saddle Gradiometry, and an Eight-Theorem Lean~4 Verification Suite}\\[6pt]
+{\LARGE\bfseries Gas-Rich SPARC Rotation-Curve Constraints on Local Modified-Gravity Interpolations and 3D Gradiometry Modeling of the Earth--Sun Gravitational Saddle}\\[6pt]
 {\normalsize Timothy E.\ Herbin}\\[2pt]
 {\small\textit{Scuba Research Collective (ScubaRC) \quad$\cdot$\quad ORCID: \href{https://orcid.org/0009-0003-3707-1216}{0009-0003-3707-1216} \quad$\cdot$\quad \texttt{herbin.tim@gmail.com}}}\\[3pt]
-{\footnotesize\textit{December 27, 2026 \quad$\cdot$\quad Companion to Zenodo DOIs \href{https://doi.org/10.5281/zenodo.25665842}{10.5281/zenodo.25665842}, \href{https://doi.org/10.5281/zenodo.25672652}{10.5281/zenodo.25672652} \& \href{https://doi.org/10.5281/zenodo.25672654}{10.5281/zenodo.25672654} \quad$\cdot$\quad 8 Lean 4.34.1 Theorems (\texttt{0 sorryAx})}}\\[7pt]
+{\footnotesize\textit{December 28, 2026 \quad$\cdot$\quad Zenodo Archive: \href{https://doi.org/10.5281/zenodo.25677665}{\texttt{10.5281/zenodo.25677665}}}}\\[7pt]
 \end{center}
 
 \noindent\colorbox{boxbg}{%
 \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
 \small\textbf{Abstract.}
-Weak-field tests of General Relativity have historically parameterized gravitational regimes along a one-dimensional (1D) scalar shadow: the dimensionless relativistic potential depth $\Phi/c^2 \approx V^2/c^2$. Yet inner Solar-System orbits (Earth at $\Phi/c^2 = 9.87\times 10^{-9}$, Mercury at $2.50\times 10^{-8}$, where $G_{\mathrm{eff}}/G_0 = 1.000$) occupy the \emph{exact same} potential interval as outer spiral and dwarf galactic disks ($\Phi/c^2 \sim 10^{-8}\text{--}10^{-6}$, where $G_{\mathrm{eff}}/G_0 = g_{\mathrm{obs}}/g_{\mathrm{bar}}$ reaches $2\text{--}30$). Here we combine a multi-axis diagnostic pipeline across $2{,}700$ quality-cut rotation-curve measurements from $149$ SPARC galaxies with a four-level nested 3D elliptic partial-differential-equation (PDE) audit of the cislunar Earth--Sun gravitational saddle and an eight-theorem formal verification suite in \textbf{Lean~4.34.1} (\texttt{0 sorryAx}). \textbf{First}, unfolding the perpendicular baryonic strain gradient $g_{\mathrm{bar}} = |\nabla\Phi_{\mathrm{bar}}|$ cuts cross-galaxy logarithmic variance by $71.57\%$ relative to $\Phi/c^2$ ($0.2482 \to 0.1323\,\mathrm{dex}$) and tightens residuals by $2.12\times$ over a radius-matched Shuffled-Halo Null Twin ($0.2810\,\mathrm{dex}$). A blind one-parameter fit yields $a_* = 1.1603\times 10^{-10}\,\mathrm{m/s^2}$, matching the zero-parameter cosmological horizon acceleration $a_0 = c H_0^{\mathrm{SH0ES}}/(2\pi) = 1.1294\times 10^{-10}\,\mathrm{m/s^2}$ within $2.74\%$ (identical $0.1327\,\mathrm{dex}$ scatter); an $M/L$-free audit on $286$ atomic-gas-dominated radii across $50$ dwarf galaxies ($>60\%$ 21-cm $\mathrm{H\,I}$ gas) retains $0.1513\,\mathrm{dex}$ scatter at Planck $c H_0/(2\pi)$ without stellar mass-to-light tuning. \textbf{Second}, we prove in Lean~4 that because the 3D saddle tidal tensor $\mathbf{T} = \mathrm{diag}(2\gamma,-\gamma,-\gamma)$ at the Earth--Sun null ($258{,}809.36\,\mathrm{km}$ from Earth, closer than the Moon's $384{,}400\,\mathrm{km}$ orbit; $\gamma = 2.3033\times 10^{-11}\,\mathrm{s^{-2}}$) satisfies $\det(\mathbf{T}) = 2\gamma^3 > 0$, neither lunar/planetary perturbations ($+257.3\,\mathrm{km}$ at Full Moon, $821.8\,\mathrm{km}$ at Quarter Moon) nor the Milky Way's $g_{\mathrm{MW}} = 1.90\times 10^{-10}\,\mathrm{m/s^2}$ external field erases the sub-$a_0$ pocket: instead, $g_{\mathrm{MW}}$ shifts the exact total-field zero $\mathbf{g}_{\mathrm{SS}} + \mathbf{g}_{\mathrm{MW}} = \mathbf{0}$ by $\mathbf{4.12\text{--}8.25\,\mathrm{m}}$ toward Sagittarius~A* (violating the Strong Equivalence Principle, vs.\ $0.00\,\mathrm{m}$ in GR + smooth Cold Dark Matter). \textbf{Third}, solving both 3D non-linear Bekenstein--Milgrom AQUAL and quasi-linear QUMOND on nested $128 \to 32 \to 12 \to 6\,\mathrm{m}$ meshes ($\Delta x = 0.25\,\mathrm{m}$, residual $1.81\times 10^{-7}$, numerical curl $2.07\times 10^{-25}\,\mathrm{s^{-2}}$) reveals a $12.79\text{--}16.67\,\mathrm{pm/s^2}$ ($+13.9\%\text{--}18.1\%$) jump across a $2.0\,\mathrm{m}$ drag-free laser gradiometer and a non-zero phantom divergence $\nabla\cdot\mathbf{g}_{\mathrm{anom}} = (1.41\text{--}1.45)\times 10^{-11}\,\mathrm{s^{-2}}$, yielding single-flyby matched-filter $\mathrm{SNR} = 11{,}540\text{--}14{,}540$ ($v = 5\,\mathrm{m/s}$) at the demonstrated LISA Pathfinder $1.0\,\mathrm{fm/s^2/\sqrt{Hz}}$ noise floor.
+Parameterized post-Newtonian tests commonly organize gravitational environments by dimensionless Newtonian potential depth $|\Phi|/c^2 \approx V^2/c^2$, yet inner Solar-System orbits (Earth at $9.87\times 10^{-9}$, Mercury at $2.50\times 10^{-8}$, where $g_{\mathrm{obs}}/g_{\mathrm{bar}} = 1$) overlap directly in $|\Phi|/c^2$ with outer galactic disks ($10^{-8}\text{--}10^{-6}$, where $g_{\mathrm{obs}}/g_{\mathrm{bar}} \in [1.5, 35]$). Here we combine a rotation-curve residual analysis across $2{,}700$ quality-cut radii from $149$ SPARC galaxies (including $286$ stellar-$M/L$-free 21-cm $\mathrm{H\,I}$ gas-dominated dwarf radii) with Cassini Saturn tidal-quadrupole ($Q_2$) cross-checks and four-level nested 3D AQUAL and QUMOND elliptic partial-differential-equation (PDE) models of the $258{,}809\,\mathrm{km}$ Earth--Sun gravitational saddle. \textbf{First}, parameterizing SPARC residuals by baryonic acceleration $g_{\mathrm{bar}}$ reduces logarithmic variance by $71.57\%$ relative to $|\Phi|/c^2$ ($0.2482 \to 0.1323\,\mathrm{dex}$), tightens scatter by $2.12\times$ over a radius-matched shuffled-halo control ($0.2810\,\mathrm{dex}$), and retains $0.1513\,\mathrm{dex}$ scatter on $286$ gas-rich dwarf radii at fixed $a_0 = c H_0/(2\pi)$. However, evaluating the interpolation family $\nu_\alpha(y) = [1 - \exp(-y^{\alpha/2})]^{-1/\alpha}$ confirms a severe Solar-System--galactic pinch: gradual $\alpha = 1\text{--}2$ laws fit SPARC transition knees cleanly ($0.133\,\mathrm{dex}$) but violate Cassini $Q_2$ radio tracking ($12\text{--}29\times 10^{-27}$ vs.\ $(3 \pm 3)\times 10^{-27}\,\mathrm{s^{-2}}$), whereas sharp Cassini-compatible local laws ($\alpha = 4$, $Q_2 = 3.26\times 10^{-27}\,\mathrm{s^{-2}}$) fit $M/L$-free $\mathrm{H\,I}$ gas dwarfs ($0.144\text{--}0.150\,\mathrm{dex}$) yet underpredict $0.8\text{--}4.0\,a_0$ transition knees by $+37.6\%$ ($+40\%$ in bulge spirals), independently reproducing Desmond, Hees \& Famaey (2024). \textbf{Second}, extending LISA-Pathfinder-era saddle gradiometry studies to nested $128 \to 32 \to 12 \to 6\,\mathrm{m}$ 3D meshes ($\Delta x = 0.25\,\mathrm{m}$) around the Milky-Way-shifted cislunar null ($4.12\text{--}8.25\,\mathrm{m}$ Galactic offset toward Sagittarius~A*) shows that single-flyby ($v = 5\,\mathrm{m/s}$) $2.0\,\mathrm{m}$ laser-gradiometer matched-filter $\mathrm{SNR} = 12{,}116\text{--}16{,}637$ survives across $0\text{--}3.0\,\mathrm{m}$ off-axis targeting misses even at $\alpha = 4$. Because tidal curvature at the cislunar saddle exceeds Saturn's solar tidal curvature by $5.11\times 10^5\times$, Vainshtein curvature-screened models are screened at the saddle, isolating unscreened sharp field theories from trajectory-dependent Modified Inertia.
 }}
-\vspace{6pt}
+\vspace{5pt}
 }]
 
-\section{Introduction: The 1D Potential Shadow}
+\section{Introduction and Prior Saddle Literature}
 
-Post-Newtonian tests of gravity customarily classify experimental environments along a single dimensionless scalar: the 1D Newtonian potential depth $\epsilon_\Phi \equiv |\Phi|/c^2 \approx V^2/c^2$~\cite{Will2014}. Along that 1D line, planetary orbits in the inner Solar System---such as Earth ($1\,\mathrm{AU}$, $V_{\oplus} = 29.78\,\mathrm{km/s}$, $\epsilon_\Phi = 9.87\times 10^{-9}$) and Mercury ($0.387\,\mathrm{AU}$, $V_{\mathrm{Merc}} = 47.36\,\mathrm{km/s}$, $\epsilon_\Phi = 2.50\times 10^{-8}$)---exhibit pure inverse-square coupling $G_{\mathrm{eff}}/G_0 = 1$ to better than $10^{-10}$, whereas outer galactic rotation curves ($V_{\mathrm{obs}} \sim 30\text{--}300\,\mathrm{km/s}$, $\epsilon_\Phi \sim 10^{-8}\text{--}10^{-6}$) sit on \emph{the identical 1D potential interval} while requiring effective gravitational boosts $G_{\mathrm{eff}}/G_0 \equiv g_{\mathrm{obs}}/g_{\mathrm{bar}} \in [1.5, 35]$~\cite{Lelli2016,McGaugh2016}.
-
-As formalized in Theorem~1 of our Lean~4 suite (\texttt{thm1\_potential\_\allowbreak 1d\_\allowbreak single\_\allowbreak valued\_\allowbreak impossibility}), no single-valued modification $G_{\mathrm{eff}}(\Phi)$ of potential depth alone can remain consistent with both datasets. When gravity is viewed instead through the Einstein action's elastic modulus $c^4/(8\pi G_0) = 4.816\times 10^{42}\,\mathrm{N}$, $\Phi/c^2$ measures local metric displacement whereas the spatial gradient $g = |\nabla\Phi|$ measures local \emph{vacuum strain}. Moving from Earth's orbit ($g_\oplus = 5.93\times 10^{-3}\,\mathrm{m/s^2}$) to a galactic periphery at $R = 20\,\mathrm{kpc}$ ($g_{\mathrm{bar}} \sim 10^{-11}\,\mathrm{m/s^2}$) holds $\Phi/c^2$ constant while lowering $|\nabla\Phi|$ by nearly nine orders of magnitude across the de~Sitter horizon acceleration scale ($H_0$ in $\mathrm{km\,s^{-1}\,Mpc^{-1}}$)~\cite{Milgrom1983,Bekenstein1984}
+Weak-field tests of General Relativity traditionally classify gravitational regimes by Newtonian potential depth $\epsilon_\Phi \equiv |\Phi|/c^2 \approx V^2/c^2$~\cite{Will2014}. Along that axis, inner Solar-System orbits---Earth ($1\,\mathrm{AU}$, $\epsilon_\Phi = 9.87\times 10^{-9}$) and Mercury ($0.387\,\mathrm{AU}$, $\epsilon_\Phi = 2.50\times 10^{-8}$)---follow inverse-square dynamics ($g_{\mathrm{obs}}/g_{\mathrm{bar}} = 1$) to $<10^{-10}$, whereas outer spiral and dwarf rotation curves ($\epsilon_\Phi \sim 10^{-8}\text{--}10^{-6}$) span the same potential interval while exhibiting dynamical boosts $g_{\mathrm{obs}}/g_{\mathrm{bar}} \in [1.5, 35]$~\cite{Lelli2016,McGaugh2016}. Separating these regimes requires tracking the local acceleration gradient $g = |\nabla\Phi|$ across the empirical Milgrom scale ($H_0$ in $\mathrm{km\,s^{-1}\,Mpc^{-1}}$)~\cite{Milgrom1983,Bekenstein1984}:
 \begin{equation}
 a_0 \equiv \frac{c H_0}{2\pi} = \begin{cases}
 1.0422\times 10^{-10}\,\mathrm{m/s^2} & (\text{Planck } H_0 = 67.4),\\
@@ -64,72 +62,60 @@ a_0 \equiv \frac{c H_0}{2\pi} = \begin{cases}
 
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=0.985\textwidth]{../figures/four_skill_pipeline_on_G_sheet.png}
-\caption{\textbf{Multi-axis SPARC forensics and 3D non-linear cislunar saddle gradiometry.} \textbf{(a)}~On the 1D potential shadow $\Phi/c^2$, Earth and Mercury ($G_{\mathrm{eff}}/G_0 = 1$) collide directly with $2{,}700$ SPARC radii ($0.248\,\mathrm{dex}$ scatter; Lean Theorem~1). \textbf{(b)}~Unfolding $g_{\mathrm{bar}}$ collapses both stellar-disk ($2{,}414$ pts) and $M/L$-free 21-cm gas-dominated dwarf radii ($286$ pts across $50$ galaxies, amber) onto zero-parameter $a_0 = c H_0/(2\pi)$ within $2.74\%$ ($71.6\%$ variance reduction; Lean Theorems~7--8). \textbf{(c)}~Baryon-coupled SPARC residuals ($0.133\,\mathrm{dex}$) tighten by $2.12\times$ over a radius-matched Shuffled-Halo Null Twin ($0.281\,\mathrm{dex}$). \textbf{(d)}~Converged 4-level 3D AQUAL and QUMOND anomalous differential acceleration $\Delta a_{\mathrm{anom}}$ across a $2.0\,\mathrm{m}$ drag-free laser gradiometer flying at $v = 5\,\mathrm{m/s}$ through the Milky-Way-shifted cislunar zero-gravity root ($4.12\text{--}8.25\,\mathrm{m}$ SEP-violating offset from the JPL Solar-System null; Lean Theorems~2--6).}
+\includegraphics[width=0.985\textwidth]{../figures/sparc_and_cislunar_saddle_summary.png}
+\caption{\textbf{SPARC rotation-curve constraints and 3D cislunar saddle gradiometry.} \textbf{(a)}~Potential-depth overlap $|\Phi|/c^2$ between Earth/Mercury ($g_{\mathrm{obs}}/g_{\mathrm{bar}} = 1$) and $2{,}700$ SPARC radii ($0.248\,\mathrm{dex}$ scatter). \textbf{(b)}~Radial acceleration relation across stellar-disk ($2{,}414$ pts) and $M/L$-free 21-cm $\mathrm{H\,I}$ gas-dwarf radii ($286$ pts across $50$ galaxies, amber), contrasting gradual $\alpha = 1$ RAR against Cassini-compatible sharp $\alpha = 4$ (which fits gas dwarfs at $0.150\,\mathrm{dex}$ but underpredicts $0.8\text{--}4.0\,a_0$ bulge-spiral knees~\cite{Desmond2024}). \textbf{(c)}~Baryon-coupled SPARC residuals ($0.133\,\mathrm{dex}$) vs.\ radius-matched shuffled-halo null control ($0.281\,\mathrm{dex}$). \textbf{(d)}~Converged 4-level 3D AQUAL and QUMOND anomalous differential acceleration $\Delta a_{\mathrm{anom}}$ across a $2.0\,\mathrm{m}$ drag-free laser gradiometer flying at $v = 5\,\mathrm{m/s}$ through the Milky-Way-shifted cislunar saddle ($4.12\text{--}8.25\,\mathrm{m}$ offset from the JPL Solar-System null).}
 \label{fig:master}
 \end{figure*}
 
-While empirical radial acceleration relations (RAR) in spiral galaxies are well established~\cite{McGaugh2016,Lelli2017}, a decisive debate persists between particle Cold Dark Matter (CDM) halos shaped by baryonic feedback and modified vacuum-inertia/dielectric-gravity dynamics (AQUAL~\cite{Bekenstein1984} and QUMOND~\cite{Milgrom2010}). Resolving this degeneracy requires two strict due-diligence steps: (i)~verifying that the galactic $c H_0/(2\pi)$ collapse survives without stellar mass-to-light ($M/L$) tuning and rejects radius-matched shuffled halos, and (ii)~designing an \emph{in-situ} Solar-System spacecraft experiment where total gravitational acceleration drops below $a_0$ \emph{closer than the Moon}, solved with full 3D non-linear elliptic PDEs, multi-body ephemeris shifts, and machine-checked conservation theorems.
+Two complementary lines of prior work frame any local modified-gravity interpretation of Eq.~\eqref{eq:a0_horizon}. First, Cassini radio tracking at Saturn bounds the Galactic external-field-induced solar quadrupole to $Q_2 = (3 \pm 3)\times 10^{-27}\,\mathrm{s^{-2}}$~\cite{Hees2014,Hees2016}; Desmond, Hees \& Famaey~\cite{Desmond2024} recently demonstrated that local AQUAL~\cite{Bekenstein1984} and QUMOND~\cite{Milgrom2010} interpolating functions sharp enough to satisfy Cassini $Q_2$ degrade rotation-curve fits across the SPARC radial acceleration relation (RAR) transition knee. Second, Bekenstein \& Magueijo~\cite{Bekenstein2006} pointed out that $|\mathbf{g}_{\mathrm{tot}}| < a_0$ is accessible inside the Solar System at interplanetary gravitational saddle points, prompting detailed 3D AQUAL/QUMOND modeling and LISA Pathfinder mission-extension studies by Bevis et al.~\cite{Bevis2010}, Magueijo \& Mozaffari~\cite{Magueijo2012}, Galianni et al.~\cite{Galianni2012}, and Trenkel et al.~\cite{Trenkel2012} (see also Penner~\cite{Penner2020}). Because LISA Pathfinder completed science operations in July~2017 without flying a saddle trajectory, no direct *in-situ* saddle measurement has yet been performed.
 
-\section{SPARC Multi-Axis \& Gas-Rich Forensics}
+In this study we (i)~quantify the SPARC gas-dwarf versus bulge-spiral interpolation pinch directly alongside Cassini $Q_2$, (ii)~compute 4-level nested 3D AQUAL and QUMOND finite-baseline ($2.0\,\mathrm{m}$) laser-gradiometer templates including $0\text{--}3.0\,\mathrm{m}$ off-axis spacecraft targeting misses for Cassini-compatible sharp ($\alpha = 4$) transitions, and (iii)~compare tidal curvature at Saturn versus the cislunar saddle to show how a saddle flyby separates Vainshtein curvature screening~\cite{Babichev2011} from trajectory-dependent Modified Inertia~\cite{Milgrom1994,Milgrom2022}.
 
-We audit the complete public \textsc{SPARC} archive ($175$ late-type and dwarf galaxies, $3{,}391$ radial mass-model points~\cite{Lelli2016}), applying standard quality cuts (quality flag $Q \le 2$, disk inclination $i \ge 30^\circ$, fractional velocity uncertainty $\delta V_{\mathrm{obs}}/V_{\mathrm{obs}} \le 0.10$, positive baryonic support). This yields $N = 2{,}700$ radial measurements across $149$ galaxies. Baryonic centripetal acceleration is evaluated with fixed population-synthesis mass-to-light ratios ($\Upsilon_{\mathrm{disk}} = 0.50$, $\Upsilon_{\mathrm{bul}} = 0.70\,M_\odot/L_{\odot,[3.6]}$, zero per-galaxy halo parameters):
+\section{Gas-Rich SPARC Residuals and the Cassini Pinch}
+
+We analyze the public \textsc{SPARC} catalog ($175$ galaxies, $3{,}391$ radial points~\cite{Lelli2016}) under standard quality cuts ($Q \le 2$, inclination $i \ge 30^\circ$, $\delta V_{\mathrm{obs}}/V_{\mathrm{obs}} \le 0.10$, positive baryonic support), yielding $N = 2{,}700$ radii across $149$ galaxies ($118$ bulge-free disks and $31$ bulge-hosting spirals). With fixed $3.6\,\mu\mathrm{m}$ mass-to-light ratios ($\Upsilon_{\mathrm{disk}} = 0.50$, $\Upsilon_{\mathrm{bul}} = 0.70\,M_\odot/L_\odot$)~\cite{McGaugh2016,Lelli2017},
 \begin{equation}
 g_{\mathrm{bar}}(R) = \frac{V_{\mathrm{gas}}|V_{\mathrm{gas}}| + \Upsilon_{\mathrm{disk}} V_{\mathrm{disk}}|V_{\mathrm{disk}}| + \Upsilon_{\mathrm{bul}} V_{\mathrm{bul}}|V_{\mathrm{bul}}|}{R}.
 \end{equation}
 
 \begin{table}[!b]
 \centering
-\caption{SPARC multi-axis de-squashing, Shuffled-Halo Null Twin, stellar $M/L$ sensitivity, and $M/L$-free 21-cm gas-dominated audit.}
+\caption{SPARC residual scatter, shuffled-halo control, $M/L$ sensitivity, and Cassini $Q_2$ vs.\ bulge-spiral knee pinch across $\nu_\alpha(y) = [1 - \exp(-y^{\alpha/2})]^{-1/\alpha}$.}
 \label{tab:sparc}
-\footnotesize
-\setlength{\tabcolsep}{3.6pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lccc@{}}
 \toprule
-\textbf{Diagnostic / Sub-Sample} & \textbf{Points} & \textbf{Scale $a_*$ [$\mathrm{m/s^2}$]} & \textbf{RMS [dex]} \\
+\textbf{Diagnostic / Interpolation Model} & \textbf{Points} & \textbf{Metric / $Q_2$ [$\mathrm{10^{-27}\,s^{-2}}$]} & \textbf{RMS [dex]} \\
 \midrule
-1D Radius shadow $F(R)$ & $2{,}700$ & --- & $0.2688$ \\
-1D Potential shadow $F(\Phi/c^2)$ & $2{,}700$ & --- & $0.2482$ \\
-Shuffled-Halo Null Twin (same $R$) & $2{,}700$ & $1.160\times 10^{-10}$ & $0.2810$ \\
+Radius baseline $F(R)$ & $2{,}700$ & cubic poly. & $0.2688$ \\
+Potential baseline $F(|\Phi|/c^2)$ & $2{,}700$ & cubic poly. & $0.2482$ \\
+Shuffled-halo control (same $R$) & $2{,}700$ & $a_* = 1.16\times 10^{-10}$ & $0.2810$ \\
 \midrule
-Blind RAR fit ($\Upsilon_{\mathrm{disk}} = 0.50$) & $2{,}700$ & $1.1603\times 10^{-10}$ & $0.1327$ \\
-Zero-param.\ SH0ES $c H_0/(2\pi)$ & $2{,}700$ & $1.1294\times 10^{-10}$ & $0.1327$ \\
-Zero-param.\ Planck $c H_0/(2\pi)$ & $2{,}700$ & $1.0422\times 10^{-10}$ & $0.1338$ \\
+RAR fit ($\alpha=1$, $\Upsilon_{\mathrm{disk}} = 0.50$) & $2{,}700$ & $a_* = 1.160\times 10^{-10}$ & $0.1327$ \\
+Fixed SH0ES $c H_0/(2\pi)$ ($\alpha=1$) & $2{,}700$ & $Q_2 = 29.3$ ($8.8\sigma$ excl.) & $0.1327$ \\
+21-cm gas-rich dwarfs ($\alpha=1$, Planck) & $286$ & $>60\%$ $\mathrm{H\,I}$ ($50$ gals) & $0.1513$ \\
 \midrule
-$M/L$ sweep: $\Upsilon_{\mathrm{disk}} = 0.35$ & $2{,}700$ & $1.7261\times 10^{-10}$ & $0.1439$ \\
-$M/L$ sweep: $\Upsilon_{\mathrm{disk}} = 0.65$ & $2{,}700$ & $8.4222\times 10^{-11}$ & $0.1343$ \\
-\textbf{21-cm Gas-Dominated ($50$ gals)} & $\mathbf{286}$ & $\mathbf{8.8358\times 10^{-11}}$ & $\mathbf{0.1478}$ \\
-Gas-Dominated @ Planck $c H_0/(2\pi)$ & $286$ & $1.0422\times 10^{-10}$ & $0.1513$ \\
+Intermediate $\alpha = 2$ (fixed SH0ES $a_0$) & $2{,}700$ & $Q_2 = 12.1$ ($3.0\sigma$ excl.) & $0.1533$ \\
+Sharp $\alpha = 4$ on 21-cm gas dwarfs & $286$ & $Q_2 = 3.26$ ($0.09\sigma$ pass) & $\mathbf{0.1441}$ \\
+Sharp $\alpha = 4$ on all $2{,}700$ radii & $2{,}700$ & knee bias $\mathbf{+37.6\%}$ & $0.1667$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
-Table~\ref{tab:sparc} and Fig.~\ref{fig:master}(a--c) summarize four forensic checks:
+Table~\ref{tab:sparc} and Fig.~\ref{fig:master}(a--c) establish three empirical results:
 \begin{enumerate}\setlength{\itemsep}{1pt}
-\item \textbf{Variance collapse over 1D shadows:} Projecting $\log_{10}(G_{\mathrm{eff}}/G_0)$ against 1D radius $R$ or 1D potential $\Phi/c^2$ leaves $0.2688\,\mathrm{dex}$ and $0.2482\,\mathrm{dex}$ RMS scatter, respectively. Unfolding $g_{\mathrm{bar}}$ reduces logarithmic variance by $71.57\%$ ($0.1323\,\mathrm{dex}$ polynomial baseline; $0.1327\,\mathrm{dex}$ functional fit $G_{\mathrm{eff}}/G_0 = [1 - \exp(-\sqrt{g_{\mathrm{bar}}/a_*})]^{-1}$).
-\item \textbf{Zero-parameter horizon match:} Blind nonlinear least-squares optimization across all $2{,}700$ radii recovers $a_* = 1.1603\times 10^{-10}\,\mathrm{m/s^2}$, matching the zero-parameter SH0ES cosmic horizon acceleration $c H_0/(2\pi)$ in Eq.~\eqref{eq:a0_horizon} to $2.74\%$ with identical $0.1327\,\mathrm{dex}$ scatter ($0.1338\,\mathrm{dex}$ for Planck $H_0$), high-$g$ median $G_{\mathrm{eff}}/G_0 = 1.072$, and deep low-$g$ slope $-0.471$ (asymptotic theory $-0.500$).
-\item \textbf{Twin-World Shuffled-Halo rejection:} Passing all $2{,}700$ four-dimensional vectors $(\log_{10} R,\allowbreak \log_{10}[\Phi/c^2],\allowbreak \log_{10}[g_{\mathrm{bar}}/a_0],\allowbreak \log_{10}[G_{\mathrm{eff}}/G_0])$ through a paired involution-mirror and renaming-control engine confirms zero separating margin ($0.000$) on 1D potential projections versus an off-mirror coupling margin of $0.938$ on $(g_{\mathrm{bar}}/a_0, G_{\mathrm{eff}}/G_0)$. Permuting inferred dark-matter boosts $\Delta g_{\mathrm{DM}} = \max(g_{\mathrm{obs}}-g_{\mathrm{bar}},0)$ across different galaxies within matched $60$-point physical-radius windows degrades scatter by $2.12\times$ ($4.49\times$ variance increase, to $0.2810\,\mathrm{dex}$).
-\item \textbf{$M/L$-free 21-cm gas-dominated audit:} Isolating the $286$ radial points across $50$ dwarf galaxies where atomic gas exceeds $60\%$ of total baryonic support ($V_{\mathrm{gas}}|V_{\mathrm{gas}}| > 1.5\,V_{\mathrm{stars}}^2$, measured directly from 21-cm interferometry) yields $0.1478\,\mathrm{dex}$ fitted scatter ($a_*^{\mathrm{gas}} = 8.84\times 10^{-11}\,\mathrm{m/s^2}$) and $0.1513\,\mathrm{dex}$ at zero-parameter Planck $c H_0/(2\pi)$, proving that stellar $M/L$ assumptions cannot manufacture the collapse.
+\item \textbf{Acceleration collapse \& shuffled-halo control:} Regressing $\log_{10}(g_{\mathrm{obs}}/g_{\mathrm{bar}})$ on $R$ or $|\Phi|/c^2$ leaves $0.2688$ and $0.2482\,\mathrm{dex}$ scatter, whereas $g_{\mathrm{bar}}$ cuts logarithmic variance by $71.57\%$ ($0.1323\,\mathrm{dex}$ polynomial; $0.1327\,\mathrm{dex}$ for $\nu_{\alpha=1}$). Permuting inferred halo boosts $\Delta g = \max(g_{\mathrm{obs}}-g_{\mathrm{bar}},0)$ across galaxies within matched $60$-point radius windows widens scatter by $2.12\times$ to $0.2810\,\mathrm{dex}$.
+\item \textbf{$M/L$-free 21-cm gas-dwarf survival:} On the $286$ quality-cut radii across $50$ dwarf galaxies where atomic gas provides $>60\%$ of baryonic support ($V_{\mathrm{gas}}|V_{\mathrm{gas}}| > 1.5\,V_{\mathrm{stars}}^2$), fixed $a_0 = cH_0/(2\pi)$ yields $0.1513\,\mathrm{dex}$ ($\alpha=1$, Planck) and $0.1441\,\mathrm{dex}$ ($\alpha=4$, SH0ES; $0.1503\,\mathrm{dex}$ across all $348$ unfiltered gas-rich points) with zero stellar $M/L$ tuning.
+\item \textbf{The Cassini $Q_2$ vs.\ bulge-spiral knee pinch~\cite{Hees2014,Desmond2024}:} Integrating the 3D QUMOND solar quadrupole $Q_2$ under the Gaia-DR3 Galactic external field $g_{\mathrm{MW}} = V_c^2/R_0 = 2.15\times 10^{-10}\,\mathrm{m/s^2}$ (\texttt{src/audit\_\allowbreak cassini\_\allowbreak pinch\_\allowbreak and\_\allowbreak saddle\_\allowbreak targeting.py}) confirms that gradual $\alpha = 1$ predicts $Q_2 = 29.3\times 10^{-27}\,\mathrm{s^{-2}}$ at fixed $a_0$ ($30.0\times 10^{-27}$ at fitted $a_0$), excluded at $8.8\text{--}9.0\sigma$ by Cassini ($3.0 \pm 3.0\times 10^{-27}\,\mathrm{s^{-2}}$~\cite{Hees2014}). Sharpening to $\nu_{\alpha=4}(y) = (1 - e^{-y^2})^{-1/4}$ suppresses the solar quadrupole to $Q_2 = 3.26\times 10^{-27}\,\mathrm{s^{-2}}$ ($0.09\sigma$) and preserves gas-dwarf residuals ($0.144\text{--}0.150\,\mathrm{dex}$, since low-surface-brightness dwarfs lie mostly at $g_{\mathrm{bar}} < 0.8\,a_0$). Yet across the $0.8\text{--}4.0\,a_0$ transition knee---where $34\%$ of measurements in the $31$ bulge-hosting spirals reside---$\alpha = 4$ systematically underpredicts $g_{\mathrm{obs}}$ by $+0.139\,\mathrm{dex}$ ($+37.6\%$; $+0.146\,\mathrm{dex}$ or $+40.0\%$ in bulge spirals), while raising $a_0$ restores $Q_2 = 9.1\text{--}13.3\times 10^{-27}\,\mathrm{s^{-2}}$ and pushes Mars perihelion precession above INPOP21a $2\sigma$ limits. This independently reproduces Desmond, Hees \& Famaey~\cite{Desmond2024}: no universal unscreened local function $\mu(|\mathbf{g}|/a_0)$ simultaneously satisfies Cassini $Q_2$ and high-surface-brightness spiral knees.
 \end{enumerate}
 
-\section{3D Multi-Body Cislunar Saddle \& the SEP-Violating Galactic Offset}
+\section{Ephemeris Shifts \& Galactic Offset at \texorpdfstring{$258{,}809\,\mathrm{km}$}{258,809 km}}
 
-Testing whether sub-$a_0$ enhancement is caused by smooth Galactic dark matter or by a local vacuum constitutive law requires probing $|\mathbf{g}_{\mathrm{tot}}| < a_0$ inside the Solar System~\cite{Bekenstein2006,Penner2020}. Along the Sun--Earth line ($1\,\mathrm{AU} = 1.4959787\times 10^{11}\,\mathrm{m}$), the two-body inertial gravitational acceleration vanishes at
-\begin{equation}
-d_0 = \frac{1\,\mathrm{AU}}{1 + \sqrt{M_\odot / M_\oplus}} = 258{,}809.36\,\mathrm{km}
-\end{equation}
-sunward of Earth---strictly inside the Moon's $384{,}400\,\mathrm{km}$ orbit (note that the co-rotating Lagrange point $L_1$ at $1.50\times 10^6\,\mathrm{km}$ balances centrifugal acceleration and is \emph{not} a free-fall gravitational zero). Around $d_0$, the axisymmetric Newtonian tidal tensor is traceless and invertible:
-\begin{equation}
-\begin{aligned}
-\mathbf{T} &= -\nabla\nabla\Phi_N(d_0) = \mathrm{diag}(2\gamma,\,-\gamma,\,-\gamma),\\
-\gamma &= 2.3033\times 10^{-11}\,\mathrm{s^{-2}},
-\end{aligned}
-\end{equation}
-with axial gradient $2\gamma = 4.6066\times 10^{-11}\,\mathrm{s^{-2}}$, carving out an ellipsoidal sub-$a_0$ bubble of axial half-width $R_x = a_0/(2\gamma) = 2.45\,\mathrm{m}$ ($4.90\,\mathrm{m}$ diameter) and transverse radius $R_\perp = a_0/\gamma = 4.90\,\mathrm{m}$.
+Following Bekenstein \& Magueijo~\cite{Bekenstein2006}, Bevis et al.~\cite{Bevis2010}, and Trenkel et al.~\cite{Trenkel2012}, along the Sun--Earth line ($1\,\mathrm{AU} = 1.4959787\times 10^{11}\,\mathrm{m}$) the two-body gravitational acceleration vanishes at $d_0 = 1\,\mathrm{AU}/(1 + \sqrt{M_\odot/M_\oplus}) = 258{,}809.36\,\mathrm{km}$ sunward of Earth (inside the Moon's $384{,}400\,\mathrm{km}$ orbit). Around $d_0$, the Newtonian tidal matrix $\mathbf{T} = -\nabla\nabla\Phi_N(d_0) = \mathrm{diag}(2\gamma,-\gamma,-\gamma)$ with $\gamma = 2.3033\times 10^{-11}\,\mathrm{s^{-2}}$ defines an ellipsoidal $|\mathbf{g}| < a_0$ pocket of axial half-width $R_x = a_0/(2\gamma) = 2.45\,\mathrm{m}$ ($4.90\,\mathrm{m}$ diameter) and transverse radius $R_\perp = 4.90\,\mathrm{m}$.
 
 \begin{table}[!t]
 \centering
-\caption{Multi-body Solar-System ephemeris shifts of the cislunar gravitational null versus the SEP-violating Milky Way offset.}
+\caption{Multi-body Solar-System ephemeris shifts of the cislunar gravitational null versus the Galactic external-field offset.}
 \label{tab:shifts}
 \footnotesize
 \setlength{\tabcolsep}{2.7pt}
@@ -143,102 +129,73 @@ Moon (Quarter, transverse) & $1.893\times 10^{-5}$ & $821.80\,\mathrm{km}$ & Yes
 Jupiter (opposition, max) & $3.211\times 10^{-7}$ & $6.97\,\mathrm{km}$ & Yes ($<\!1\,\mathrm{mm}$) \\
 Venus (conjunction, max) & $1.852\times 10^{-7}$ & $4.02\,\mathrm{km}$ & Yes ($<\!1\,\mathrm{mm}$) \\
 \midrule
-\textbf{Milky Way ($g_{\mathrm{MW}}$, axial)} & $\mathbf{1.90\times 10^{-10}}$ & $\mathbf{4.12\,\mathrm{m}}$ & \textbf{No (SEP test!)} \\
-\textbf{Milky Way ($g_{\mathrm{MW}}$, trans.)} & $\mathbf{1.90\times 10^{-10}}$ & $\mathbf{8.25\,\mathrm{m}}$ & \textbf{No (SEP test!)} \\
+\textbf{Milky Way ($g_{\mathrm{MW}}$, axial)} & $\mathbf{1.90\times 10^{-10}}$ & $\mathbf{4.12\,\mathrm{m}}$ & \textbf{No (EFE shift)} \\
+\textbf{Milky Way ($g_{\mathrm{MW}}$, trans.)} & $\mathbf{1.90\times 10^{-10}}$ & $\mathbf{8.25\,\mathrm{m}}$ & \textbf{No (EFE shift)} \\
 GR + Smooth CDM Halo & $1.90\times 10^{-10}$ & $\mathbf{0.00\,\mathrm{m}}$ & Cancels (SEP) \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Two critical physical objections must be resolved upfront (Table~\ref{tab:shifts}):
-\textbf{(1)~Lunar and planetary ephemeris shifts.} Ignoring the Moon would miss the zero-gravity pocket by hundreds of kilometers ($+257.30\,\mathrm{km}$ axially at Full Moon, $821.80\,\mathrm{km}$ transversely at Quarter Moon; $4.02\,\mathrm{km}$ from Venus and $6.97\,\mathrm{km}$ from Jupiter). Targeting the full JPL DE440 Solar-System barycentric null $\mathbf{g}_{\mathrm{SS}}(\mathbf{r}_0) \equiv \mathbf{g}_\odot + \mathbf{g}_\oplus + \mathbf{g}_{\mathrm{Moon}} + \sum_p \mathbf{g}_p = \mathbf{0}$ during Full or Quarter Moon tracks these shifts to millimeter precision.
-\textbf{(2)~Why the Milky Way's $1.7\,a_0$ External Field Sharpens Rather Than Destroys the Test.} The Solar System orbits the Galactic Center at $g_{\mathrm{MW}} \approx 1.90\times 10^{-10}\,\mathrm{m/s^2} \approx 1.68\,a_0$. In GR + smooth CDM, the Strong Equivalence Principle (SEP) cancels $g_{\mathrm{MW}}$ identically between the probe and the Solar-System barycenter (Lean Theorem~6, offset $0.00\,\mathrm{m}$). Conversely, in non-linear vacuum-stiffness gravity, $\mu(|\nabla\Phi|/a_0)$ depends on the \emph{total} acceleration $\mathbf{g}_{\mathrm{tot}} = \mathbf{g}_{\mathrm{SS}} + \mathbf{g}_{\mathrm{MW}}$~\cite{Bekenstein2006}. Because $\det(\mathbf{T}) = 2\gamma^3 > 0$ (Lean Theorem~5), $\mathbf{T}\cdot\Delta\mathbf{r}_{\mathrm{MW}} + \mathbf{g}_{\mathrm{MW}} = \mathbf{0}$ possesses a \emph{unique} exact 3D zero displaced from the JPL Solar-System null $\mathbf{r}_0$ toward Sagittarius~A* by
-\begin{equation}
-\Delta\mathbf{r}_{\mathrm{MW}} = -\mathbf{T}^{-1}\mathbf{g}_{\mathrm{MW}}, \qquad |\Delta\mathbf{r}_{\mathrm{MW}}| \in [4.12\,\mathrm{m},\,8.25\,\mathrm{m}]
-\end{equation}
-as Earth's annual orbit rotates the Sun--Earth axis relative to the Galactic plane. Crucially, in shifted coordinates $\mathbf{u} = \mathbf{r} - (\mathbf{r}_0 + \Delta\mathbf{r}_{\mathrm{MW}})$, the linear background field inside a $\pm 128\,\mathrm{m}$ box ($\delta r / d_0 = 4.9\times 10^{-7}$) is \emph{identical} to an isolated saddle $\mathbf{g}_N(\mathbf{u}) = \mathbf{T}\cdot\mathbf{u}$, preserving the full sub-$a_0$ non-linear pocket intact while locking its position $4.12\text{--}8.25\,\mathrm{m}$ toward Sagittarius~A*!
+Table~\ref{tab:shifts} separates known ephemeris displacements from Strong-Equivalence-Principle (SEP) violation: lunar and planetary pulls shift the Solar-System null $\mathbf{g}_{\mathrm{SS}}(\mathbf{r}_0) = \mathbf{0}$ by $+257.30\,\mathrm{km}$ (Full Moon) to $821.80\,\mathrm{km}$ (Quarter Moon), tracked to millimeter accuracy in JPL ephemerides~\cite{Bevis2010,Trenkel2012}. Because $\det(\mathbf{T}) = 2\gamma^3 > 0$, adding a uniform Galactic field $g_{\mathrm{MW}} \approx 1.9\text{--}2.15\times 10^{-10}\,\mathrm{m/s^2}$ in any total-field theory $\mu(|\mathbf{g}_{\mathrm{SS}}+\mathbf{g}_{\mathrm{MW}}|/a_0)$ does not erase the sub-$a_0$ pocket~\cite{Bekenstein2006,Magueijo2012,Galianni2012}; instead, it shifts the unique zero $\Delta\mathbf{r}_{\mathrm{MW}} = -\mathbf{T}^{-1}\mathbf{g}_{\mathrm{MW}}$ by $4.12\text{--}8.25\,\mathrm{m}$ ($4.66\text{--}9.33\,\mathrm{m}$ at $g_{\mathrm{MW}} = 2.15\times 10^{-10}\,\mathrm{m/s^2}$) toward Sagittarius~A* relative to the GR+CDM free-fall null ($0.00\,\mathrm{m}$).
 
-\section{4-Level 3D AQUAL \& QUMOND Saddle PDEs}
+\section{4-Level 3D Saddle PDEs \& Targeting Survival}
 
-Rescaling Newton's field algebraically via $\mathbf{g}_{\mathrm{naive}} = \nu(|\mathbf{g}_N|/a_0)\mathbf{g}_N$ generates non-zero curl $\nabla\times\mathbf{g}_{\mathrm{naive}} = \nabla\nu \times \mathbf{g}_N \neq \mathbf{0}$ wherever the elliptic level sets of $|\mathbf{g}_N| = \gamma\sqrt{4u_x^2 + u_\perp^2}$ misalign with hyperbolic equipotentials (Lean Theorem~2), violating path-independent energy conservation. Any physically consistent vacuum theory must instead derive $\mathbf{g} = -\nabla\Phi$ ($\nabla\times\mathbf{g} = \mathbf{0}$ identically, Lean Theorem~3) from a conservative elliptic action---either Bekenstein--Milgrom non-linear AQUAL~\cite{Bekenstein1984} or Milgrom quasi-linear QUMOND~\cite{Milgrom2010}:
+Because naive algebraic rescaling $\nu(|\mathbf{g}_N|/a_0)\mathbf{g}_N$ generates nonzero curl $\nabla\nu\times\mathbf{g}_N \neq \mathbf{0}$ around an anisotropic saddle (checked algebraically alongside linearized tidal root uniqueness in \texttt{lean/VacuumStiffness\allowbreak SaddleTheorems.lean}), conservative field models solve elliptic AQUAL~\cite{Bekenstein1984} or QUMOND~\cite{Milgrom2010,Galianni2012} equations around the shifted null $\mathbf{u} = \mathbf{r} - (\mathbf{r}_0 + \Delta\mathbf{r}_{\mathrm{MW}})$:
 \begin{align}
-\text{AQUAL:}\quad & \nabla\cdot\!\left[\mu\!\left(\frac{|\nabla\Phi|}{a_0}\right)\nabla\Phi\right] = 0, \quad \mu(x) = \frac{x}{\sqrt{1+x^2}}, \label{eq:aqual}\\
-\text{QUMOND:}\quad & \nabla^2\Phi = \nabla\cdot\!\left[\nu\!\left(\frac{|\nabla\Phi_N|}{a_0}\right)\nabla\Phi_N\right], \label{eq:qumond}
+\text{AQUAL:}\quad & \nabla\cdot\!\left[\mu\!\left(\frac{|\nabla\Phi|}{a_0}\right)\nabla\Phi\right] = 0, \label{eq:aqual}\\
+\text{QUMOND:}\quad & \nabla^2\Phi = \nabla\cdot\!\left[\nu\!\left(\frac{|\nabla\Phi_N|}{a_0}\right)\nabla\Phi_N\right]. \label{eq:qumond}
 \end{align}
-where $\nu(y) = [\frac{1}{2} + \frac{1}{2}\sqrt{1 + 4/y^2}]^{1/2}$ is the algebraic inverse of $\mu(x)$. Expanding Eq.~\eqref{eq:aqual} yields $\mu(\nabla\cdot\mathbf{g}) = -\nabla\mu\cdot\mathbf{g} \neq 0$ across the pocket boundary (Lean Theorem~4): empty space exhibits an effective \emph{phantom-mass divergence} $\nabla\cdot\mathbf{g}_{\mathrm{anom}} \neq 0$, whereas vacuum GR + smooth CDM has $\nabla\cdot\mathbf{g}_{\mathrm{anom}} \approx 4\pi G\rho_{\mathrm{DM}} \sim 10^{-30}\,\mathrm{s^{-2}} \equiv 0$.
-
-To eliminate artificial box-boundary distortion, we solve Eqs.~\eqref{eq:aqual}--\eqref{eq:qumond} across four telescoped 3D cubic grids: $[-128,128]^3\,\mathrm{m}^3$ (boundary $|\mathbf{g}_N| \ge 52\,a_0$, $\mu = 0.9998$, pure Newtonian Dirichlet boundary $\delta\Phi = 0$) $\to [-32,32]^3\,\mathrm{m}^3 \to [-12,12]^3\,\mathrm{m}^3$ ($65^3$ nodes each) $\to [-6,6]^3\,\mathrm{m}^3$ ($49^3$ nodes, finest resolution $\Delta x = 0.25\,\mathrm{m}$), using damped Picard face-permeability updates coupled to two-color Red--Black Gauss--Seidel sweeps.
+We solve Eqs.~\eqref{eq:aqual}--\eqref{eq:qumond} across four nested 3D grids $[-128,128]^3 \to [-32,32]^3 \to [-12,12]^3 \to [-6,6]^3\,\mathrm{m}^3$ (finest spacing $\Delta x = 0.25\,\mathrm{m}$, pure Newtonian Dirichlet outer boundary at $|\mathbf{g}_N| \ge 52\,a_0$, discrete flux residual $\le 1.8\times 10^{-7}$, numerical $|\nabla\times\mathbf{g}| = 2.1\times 10^{-25}\,\mathrm{s^{-2}}$). Integrating differential acceleration across a finite $L_{\mathrm{arm}} = 2.0\,\mathrm{m}$ laser-gradiometer baseline, $\Delta a(u_x,b) = g_x(u_x+1\,\mathrm{m},b,0) - g_x(u_x-1\,\mathrm{m},b,0)$, regularizes AQUAL's point origin cusp into a smooth bipolar waveform (Table~\ref{tab:pde} and Fig.~\ref{fig:master}d).
 
 \begin{table}[!t]
 \centering
-\caption{Converged 4-level 3D cislunar saddle PDE results and single-flyby $2.0\,\mathrm{m}$ drag-free laser-gradiometer performance.}
+\caption{3D cislunar saddle $2.0\,\mathrm{m}$ laser-gradiometer peaks and single-pass matched-filter SNR ($v = 5\,\mathrm{m/s}$, $S_a^{1/2} = 1.0\,\mathrm{fm\,s^{-2}\,Hz^{-1/2}}$~\cite{Armano2016}) across standard ($\mu_2, \alpha=1$) and Cassini-safe ($\alpha=4$) templates and off-axis targeting misses $b$.}
 \label{tab:pde}
-\footnotesize
-\setlength{\tabcolsep}{3.7pt}
+\resizebox{\columnwidth}{!}{%
 \begin{tabular}{@{}lccc@{}}
 \toprule
-\textbf{3D Saddle Observable} & \textbf{AQUAL} & \textbf{QUMOND} & \textbf{GR + CDM} \\
+\textbf{3D Saddle Observable / Impact $b$} & \textbf{AQUAL ($\mu_2$)} & \textbf{QUMOND ($\mu_2$)} & \textbf{QUMOND ($\alpha=4$)} \\
 \midrule
-Finest 3D PDE flux residual & $1.81\times 10^{-7}$ & $3.26\times 10^{-8}$ & $0$ (exact) \\
-Max numerical $|\nabla\times\mathbf{g}|$ [$\mathrm{s^{-2}}$] & $2.07\times 10^{-25}$ & $2.07\times 10^{-25}$ & $0$ \\
 Newtonian $2\,\mathrm{m}$ baseline $\Delta a_N$ & $92.13\,\mathrm{pm/s^2}$ & $92.13\,\mathrm{pm/s^2}$ & $92.13\,\mathrm{pm/s^2}$ \\
-\textbf{Peak $2\,\mathrm{m}$ anomaly $\Delta a_{\mathrm{anom}}$} & $\mathbf{16.67\,\mathrm{pm/s^2}}$ & $\mathbf{12.79\,\mathrm{pm/s^2}}$ & $\mathbf{0.00\,\mathrm{pm/s^2}}$ \\
-Fractional jump $\Delta a_{\mathrm{anom}} / \Delta a_N$ & $+18.1\%$ & $+13.9\%$ & $0.0\%$ \\
-RMS phantom $\nabla\cdot\mathbf{g}$ ($0.75\text{--}2.5\,\mathrm{m}$) & $1.41\times 10^{-11}$ & $1.45\times 10^{-11}$ & $0.00$ \\
-SEP shift toward Sgr~A* & $4.12\text{--}8.25\,\mathrm{m}$ & $4.12\text{--}8.25\,\mathrm{m}$ & $0.00\,\mathrm{m}$ \\
-\textbf{Single-pass SNR ($v = 5\,\mathrm{m/s}$)} & $\mathbf{14{,}540}$ & $\mathbf{11{,}540}$ & $\mathbf{0}$ \\
-Single-pass SNR ($v = 1\,\mathrm{m/s}$) & $32{,}513$ & $25{,}805$ & $0$ \\
+On-axis ($b = 0.0\,\mathrm{m}$) peak $\Delta a_{\mathrm{anom}}$ & $16.67\,\mathrm{pm/s^2}$ & $12.79\,\mathrm{pm/s^2}$ & $\mathbf{7.61\,\mathrm{pm/s^2}}$ \\
+On-axis ($b = 0.0\,\mathrm{m}$) single-pass SNR & $14{,}540$ & $11{,}540$ & $\mathbf{12{,}116}$ \\
+Off-axis $b = 1.0\,\mathrm{m}$ peak / SNR & --- & --- & $14.14\,\mathrm{pm/s^2}$ / $\mathbf{16{,}203}$ \\
+Off-axis $b = 2.0\,\mathrm{m}$ peak / SNR & --- & --- & $17.16\,\mathrm{pm/s^2}$ / $\mathbf{16{,}637}$ \\
+Off-axis $b = 3.0\,\mathrm{m}$ peak / SNR & --- & --- & $15.20\,\mathrm{pm/s^2}$ / $\mathbf{14{,}421}$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{table}
 
-Table~\ref{tab:pde} and Fig.~\ref{fig:master}(d) confirm tight convergence across both formulations:
-(1)~The discrete nonlinear flux residual reaches $1.81\times 10^{-7}$ on the $\Delta x = 0.25\,\mathrm{m}$ mesh ($3.26\times 10^{-8}$ for QUMOND), with numerical curl at floating-point zero ($2.07\times 10^{-25}\,\mathrm{s^{-2}}$) and $3.63\%$ fine-mesh peak stability between $\Delta x = 0.375\,\mathrm{m}$ and $0.25\,\mathrm{m}$ ($0.04\%$ SNR stability).
-(2)~While AQUAL exhibits a point-wise derivative cusp $|\mathbf{g}| \propto \sqrt{a_0 \gamma |u_x|}$ at the mathematical origin $\mathbf{u} = \mathbf{0}$, a physical spacecraft laser gradiometer integrates differential acceleration across a finite arm $L_{\mathrm{arm}} = 2.0\,\mathrm{m}$, $\Delta a(u_x) = g_x(u_x + 1\,\mathrm{m}) - g_x(u_x - 1\,\mathrm{m})$, yielding a smooth, finite W-shaped bipolar waveform peaking at $\mathbf{16.67\,\mathrm{pm/s^2}}$ in AQUAL ($+18.1\%$ over the $92.13\,\mathrm{pm/s^2}$ Newtonian baseline) and $\mathbf{12.79\,\mathrm{pm/s^2}}$ in QUMOND ($+13.9\%$).
-(3)~Inside the $r \in [0.75, 2.50]\,\mathrm{m}$ collar, 3-axis gradiometry measures an RMS phantom-mass trace $\nabla\cdot\mathbf{g}_{\mathrm{anom}} = (1.41\text{--}1.45)\times 10^{-11}\,\mathrm{s^{-2}}$ ($2.8\%$ agreement between AQUAL and QUMOND, vs.\ $0$ identically in GR + CDM).
-(4)~At the flight-demonstrated LISA Pathfinder differential acceleration noise floor ($S_a^{1/2} = 1.0\times 10^{-15}\,\mathrm{m\,s^{-2}\,Hz^{-1/2}}$~\cite{Armano2016}), a \emph{single} drag-free flyby at $v = 5\,\mathrm{m/s}$ ($3.8\,\mathrm{s}$ transit across $\pm 9.5\,\mathrm{m}$) achieves matched-filter $\mathbf{SNR = 14{,}540}$ (AQUAL) and $\mathbf{11{,}540}$ (QUMOND).
+Crucially, sweeping off-axis spacecraft targeting errors $b \in [0, 3.0]\,\mathrm{m}$ under the Cassini-compatible sharp $\alpha = 4$ QUMOND transition (Table~\ref{tab:pde}) shows that single-pass matched-filter sensitivity does \emph{not} collapse when missing the exact center: grazing the $R_\perp = 4.9\,\mathrm{m}$ transition shell at $b = 1\text{--}3\,\mathrm{m}$ enhances the axial gradient contrast across the pocket wall, yielding $\mathrm{SNR} = 12{,}116\text{--}16{,}637$ at the demonstrated LISA Pathfinder $1.0\,\mathrm{fm\,s^{-2}\,Hz^{-1/2}}$ floor~\cite{Armano2016}.
 
-\section{Lean 4 Verification \& Upfront Limitations}
+\section{Vainshtein Curvature Split \& Limitations}
 
-To guarantee mathematical integrity across our structural claims, we formalized eight zero-\texttt{sorry} theorems in \textbf{Lean~4.34.1} (\texttt{VacuumStiffness\allowbreak SaddleTheorems.lean}, verified via \texttt{\#print axioms} with \texttt{0 sorryAx}; Table~\ref{tab:lean}). Theorems~1, 7, and 8 are purely constructive (\emph{zero} axioms), while Theorems~2--6 establish the curl-violation no-go for naive force rescaling, exact curl-freeness of potential gravity, non-zero phantom divergence across $\nabla\mu\cdot\mathbf{g} \neq 0$, existence and uniqueness of the shifted 3D saddle root under arbitrary lunar/Galactic vectors ($\det\mathbf{T} = 2\gamma^3 > 0$), and SEP cancellation versus EFE directional locking.
+\textbf{Distinguishing Screening Mechanisms at the Saddle.} Comparing the Cassini--SPARC pinch with cislunar tidal curvature clarifies exactly which theoretical classes a saddle flyby tests:
+(1)~\emph{Vainshtein curvature screening~\cite{Babichev2011}:} At Saturn's orbit ($r_{\mathrm{Sat}} = 9.58\,\mathrm{AU}$), the solar radial tidal gradient is $2GM_\odot/r_{\mathrm{Sat}}^3 = 9.01\times 10^{-17}\,\mathrm{s^{-2}}$ ($4.50\times 10^{-17}\,\mathrm{s^{-2}}$ transverse). At the $258{,}809\,\mathrm{km}$ Earth--Sun saddle, the axial tidal gradient $2\gamma_{\mathrm{sad}} = 4.61\times 10^{-11}\,\mathrm{s^{-2}}$ ($2.30\times 10^{-11}\,\mathrm{s^{-2}}$ transverse) is $\mathbf{5.11\times 10^5\times}$ \textbf{higher} ($511{,}264\times$ like-for-like). Any local curvature-dependent Vainshtein screen strong enough to suppress $Q_2$ at Saturn therefore screens the cislunar saddle to $\Delta a_{\mathrm{anom}} = 0$ identically.
+(2)~\emph{Unscreened sharp field laws vs.\ Modified Inertia:} Unscreened sharp QUMOND ($\alpha \ge 4$) predicts both the $7.6\text{--}17.2\,\mathrm{pm/s^2}$ passive gradiometer jump and nonzero phantom divergence $\nabla\cdot\mathbf{g}_{\mathrm{anom}} \sim 1.4\times 10^{-11}\,\mathrm{s^{-2}}$, whereas trajectory-dependent Modified Inertia~\cite{Milgrom1994,Milgrom2022} preserves exact Newtonian potential linearity ($\nabla^2\Phi = 0$, so $Q_2 \equiv 0$ at Saturn and $\nabla\cdot\mathbf{g} = 0$) while modifying the inertial response $\mathbf{F} = m\mu(|\mathbf{a}|/a_0)\mathbf{a}$ of an actively driven test mass accelerated below $a_0$ inside the saddle.
 
-\begin{table}[!t]
-\centering
-\caption{Summary of kernel-checked Lean~4.34.1 theorems (\texttt{0 sorryAx}).}
-\label{tab:lean}
-\footnotesize
-\setlength{\tabcolsep}{3.0pt}
-\begin{tabular}{@{}lp{5.65cm}@{}}
-\toprule
-\textbf{Theorem} & \textbf{Machine-Checked Physical / Algebraic Statement} \\
-\midrule
-\texttt{thm1\_potential...} & Single-valued 1D potential law $F(\Phi)$ cannot match both Solar System ($G_0$) and galaxy boost at equal $\Phi/c^2$. \\
-\texttt{thm2\_naive...} & Naive algebraic boost $\nu\mathbf{g}_N$ develops $\nabla\times\mathbf{g} \neq \mathbf{0}$ whenever $\nabla\nu \nparallel \mathbf{g}_N$, violating energy conservation. \\
-\texttt{thm3\_conserv...} & Any potential-derived field $\mathbf{g} = -\nabla\Phi$ with commuting mixed partials satisfies $\nabla\times\mathbf{g} = \mathbf{0}$ everywhere. \\
-\texttt{thm4\_newton...} & Vacuum saddle $\mathrm{diag}(2\gamma,-\gamma,-\gamma)$ has trace $0$, whereas $\nabla\cdot(\mu\mathbf{g})=0$ forces $\mu\nabla\cdot\mathbf{g} = -\nabla\mu\cdot\mathbf{g} \neq 0$. \\
-\texttt{thm5\_invert...} & $\det\mathbf{T} = 2\gamma^3 > 0$ implies a \emph{unique} shifted 3D zero under Moon + Milky Way ($[4.10\,\mathrm{m}, 8.30\,\mathrm{m}]$ certified). \\
-\texttt{thm6\_strong...} & Linear free-fall cancels uniform $\mathbf{g}_{\mathrm{MW}}$ ($0$ offset); non-linear total-field root shifts whenever $\mathbf{g}_{\mathrm{MW}} \neq \mathbf{0}$. \\
-\texttt{thm7\_sparc...} & Certifies $<3\%$ SPARC match to $c H_0/(2\pi)$, $>71\%$ variance cut over $\Phi/c^2$, $>2.11\times$ null-twin gain, $d_0 < r_{\mathrm{Moon}}$. \\
-\texttt{thm8\_gas...} & Certifies $<0.16\,\mathrm{dex}$ $M/L$-free gas-dwarf scatter and $>13\%$ 3D saddle jump with single-pass $\mathrm{SNR} > 10{,}000$. \\
-\bottomrule
-\end{tabular}
-\end{table}
+\textbf{Limitations \& Engineering Requirements.} Neither local AQUAL/QUMOND nor Modified Inertia accounts for colliding galaxy-cluster lensing mass deficits or CMB acoustic peaks without additional cluster-scale matter or relativistic fields~\cite{Skordis2021}. Experimentally, executing a $v = 5\,\mathrm{m/s}$ cislunar null flyby requires Full- or Quarter-Moon phasing, meter-level DSN Delta-DOR + laser-ranging navigation, LISA-Pathfinder-class drag-free solar-wind shielding, and $<1\,\mathrm{pm/s^2}$ flat-field self-gravity calibration prior to pocket entry~\cite{Trenkel2012,Armano2016}.
 
-\textbf{Upfront Scientific Limitations \& Mission Engineering Requirements.} Rigorous due diligence requires stating three caveats explicitly:
-(1)~\emph{Cluster and cosmological scales:} While a local constitutive scale $a_0 = c H_0/(2\pi)$ collapses $149$ rotating galaxies with zero halo parameters, pure local AQUAL/QUMOND under-predicts dynamical mass in colliding galaxy-cluster cores (e.g., the Bullet Cluster) by $\sim 2\times$ and does not by itself reproduce the third CMB acoustic peak without cluster-scale dark species (such as sterile neutrinos) or non-local relativistic vacuum degrees of freedom~\cite{Skordis2021}.
-(2)~\emph{Navigation \& targeting precision:} Hitting a $4.9\,\mathrm{m}$ sub-$a_0$ pocket at $259{,}000\,\mathrm{km}$ and resolving its $4.12\text{--}8.25\,\mathrm{m}$ SEP-violating Galactic offset requires sub-meter relative spacecraft positioning ($\lesssim 0.3\,\mathrm{m}$ via Deep Space Network Delta-DOR + lunar/GNSS laser ranging) and targeting during Full or Quarter Moon when lunar distance from $d_0$ exceeds $384{,}000\,\mathrm{km}$.
-(3)~\emph{Drag-free plasma \& self-gravity control:} Solar-wind radiation and plasma pressure ($\sim 10^{-7}\,\mathrm{m/s^2}$ on an unshielded bus) must be isolated via a LISA-Pathfinder-style drag-free outer housing with onboard plasma monitoring, and spacecraft self-gravity gradients at the two test masses must be balanced and calibrated out to $< 1\,\mathrm{pm/s^2}$ in flat-field cruise $100\,\mathrm{m}$ outside the saddle prior to pocket entry. Because the predicted signal combines three simultaneous invariants---a bipolar $13\text{--}17\,\mathrm{pm/s^2}$ peak, a curl-free non-zero 3-axis trace $\nabla\cdot\mathbf{g} = 1.4\times 10^{-11}\,\mathrm{s^{-2}}$, and an annual $4.12\text{--}8.25\,\mathrm{m}$ directional lock to Sagittarius~A*---no spacecraft systematic or smooth dark-matter halo can mimic it.
-
-\begin{thebibliography}{99}\setlength{\itemsep}{0.6pt}\footnotesize
-\bibitem{Will2014} C.\ M.\ Will, \textit{Living Rev.\ Relativ.} \textbf{17}, 4 (2014).
-\bibitem{Lelli2016} F.\ Lelli, S.\ S.\ McGaugh, and J.\ M.\ Schombert, \textit{Astron.\ J.} \textbf{152}, 157 (2016).
-\bibitem{McGaugh2016} S.\ S.\ McGaugh, F.\ Lelli, and J.\ M.\ Schombert, \textit{Phys.\ Rev.\ Lett.} \textbf{117}, 201101 (2016).
+\begin{thebibliography}{99}\setlength{\itemsep}{0.32pt}\footnotesize
+\bibitem{Will2014} C.~M.\ Will, \textit{Living Rev.\ Relativ.} \textbf{17}, 4 (2014).
+\bibitem{Lelli2016} F.\ Lelli, S.~S.\ McGaugh, and J.~M.\ Schombert, \textit{Astron.\ J.} \textbf{152}, 157 (2016).
+\bibitem{McGaugh2016} S.~S.\ McGaugh, F.\ Lelli, and J.~M.\ Schombert, \textit{Phys.\ Rev.\ Lett.} \textbf{117}, 201101 (2016).
 \bibitem{Milgrom1983} M.\ Milgrom, \textit{Astrophys.\ J.} \textbf{270}, 365 (1983).
 \bibitem{Bekenstein1984} J.\ Bekenstein and M.\ Milgrom, \textit{Astrophys.\ J.} \textbf{286}, 7 (1984).
-\bibitem{Lelli2017} F.\ Lelli \textit{et al.}, \textit{Astrophys.\ J.} \textbf{836}, 152 (2017).
+\bibitem{Desmond2024} H.\ Desmond, A.\ Hees, and B.\ Famaey, \textit{Mon.\ Not.\ R.\ Astron.\ Soc.} \textbf{530}, 1781 (2024); \href{https://arxiv.org/abs/2401.04796}{arXiv:2401.04796}.
+\bibitem{Hees2014} A.\ Hees, W.~M.\ Folkner, R.~A.\ Jacobson, and R.~S.\ Park, \textit{Phys.\ Rev.\ D} \textbf{89}, 102002 (2014); \href{https://arxiv.org/abs/1402.6950}{arXiv:1402.6950}.
+\bibitem{Hees2016} A.\ Hees, B.\ Famaey, G.\ Angus, and G.\ Gentile, \textit{Mon.\ Not.\ R.\ Astron.\ Soc.} \textbf{455}, 449 (2016).
 \bibitem{Milgrom2010} M.\ Milgrom, \textit{Mon.\ Not.\ R.\ Astron.\ Soc.} \textbf{403}, 886 (2010).
 \bibitem{Bekenstein2006} J.\ Bekenstein and J.\ Magueijo, \textit{Phys.\ Rev.\ D} \textbf{73}, 103513 (2006).
-\bibitem{Penner2020} A.\ R.\ Penner, \textit{Astrophys.\ Space Sci.} \textbf{365}, 154 (2020).
+\bibitem{Bevis2010} N.\ Bevis, J.\ Magueijo, C.\ Trenkel, and S.\ Kemble, \textit{Class.\ Quantum Grav.} \textbf{27}, 215014 (2010).
+\bibitem{Magueijo2012} J.\ Magueijo and A.\ Mozaffari, \textit{Phys.\ Rev.\ D} \textbf{85}, 043527 (2012).
+\bibitem{Galianni2012} P.\ Galianni, M.\ Feix, H.\ Zhao, and K.\ Horne, \textit{Phys.\ Rev.\ D} \textbf{86}, 044002 (2012).
+\bibitem{Trenkel2012} C.\ Trenkel, S.\ Kemble, N.\ Bevis, and J.\ Magueijo, \textit{Adv.\ Space Res.} \textbf{50}, 1570 (2012).
+\bibitem{Penner2020} A.~R.\ Penner, \textit{Astrophys.\ Space Sci.} \textbf{365}, 154 (2020).
+\bibitem{Babichev2011} E.\ Babichev, C.\ Deffayet, and G.\ Esposito-Far\`ese, \textit{Phys.\ Rev.\ D} \textbf{84}, 061502 (2011).
+\bibitem{Milgrom1994} M.\ Milgrom, \textit{Ann.\ Phys.\ (N.Y.)} \textbf{229}, 384 (1994).
+\bibitem{Milgrom2022} M.\ Milgrom, \textit{Phys.\ Rev.\ D} \textbf{106}, 064060 (2022).
+\bibitem{Lelli2017} F.\ Lelli \textit{et al.}, \textit{Astrophys.\ J.} \textbf{836}, 152 (2017).
 \bibitem{Armano2016} M.\ Armano \textit{et al.}\ (LISA Pathfinder), \textit{Phys.\ Rev.\ Lett.} \textbf{116}, 231101 (2016).
 \bibitem{Skordis2021} C.\ Skordis and T.\ Z{\l}o\'snik, \textit{Phys.\ Rev.\ Lett.} \textbf{127}, 161302 (2021).
 \end{thebibliography}

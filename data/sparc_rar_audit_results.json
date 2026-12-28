@@ -1,0 +1,38 @@
+{
+  "sparc_sample": {
+    "n_total_catalog_galaxies": 175,
+    "n_quality_cut_galaxies": 149,
+    "n_radial_measurements": 2700
+  },
+  "potential_vs_acceleration_scatter": {
+    "rms_scatter_vs_radius_R_dex": 0.2688,
+    "rms_scatter_vs_potential_Phi_c2_dex": 0.2482,
+    "rms_scatter_vs_accel_gbar_a0_dex": 0.1323,
+    "variance_reduction_over_potential_pct": 71.57
+  },
+  "horizon_scale_rar_fit": {
+    "blind_sparc_fitted_a_star_m_s2": 1.1603e-10,
+    "benchmark_planck_cH0_2pi_m_s2": 1.0422e-10,
+    "benchmark_shoes_cH0_2pi_m_s2": 1.1294e-10,
+    "ratio_sparc_fit_to_shoes_cH0_2pi": 1.0274,
+    "rms_sparc_fit_dex": 0.1327,
+    "rms_shoes_cH0_2pi_dex": 0.1327,
+    "rms_planck_cH0_2pi_dex": 0.1337,
+    "high_accel_median_Geff_over_G0": 1.0579,
+    "low_accel_log_slope_observed_vs_minus0p5": -0.4345
+  },
+  "shuffled_halo_null_control": {
+    "coupled_sparc_rms_dex": 0.1327,
+    "shuffled_halo_null_rms_dex": 0.281,
+    "shuffled_halo_scatter_ratio_x": 2.12,
+    "log_gbar_geff_abs_correlation": 0.86904
+  },
+  "cislunar_saddle_parameters": {
+    "earth_sun_inertial_null_distance_from_earth_km": 258809.36,
+    "moon_orbit_distance_km": 384400.0,
+    "inside_lunar_orbit": true,
+    "axial_tidal_gradient_2gamma_s_minus2": 4.6066e-11,
+    "sub_a0_axial_half_width_m": 2.45,
+    "sub_a0_axial_diameter_m": 4.9
+  }
+}

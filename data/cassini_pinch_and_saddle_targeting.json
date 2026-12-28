@@ -1,0 +1,129 @@
+{
+  "sample_counts": {
+    "n_quality_cut_points": 2700,
+    "n_gas_dominated_points": 286,
+    "n_bulge_spiral_galaxies": 31,
+    "n_bulge_free_disk_galaxies": 118,
+    "n_bulge_spiral_knee_points_0p8_to_4a0": 381
+  },
+  "cassini_vs_sparc_alpha_pinch": [
+    {
+      "alpha": 1.0,
+      "sparc_2700_rms_fixed_a0_dex": 0.1327,
+      "sparc_286_gas_rms_fixed_a0_dex": 0.1554,
+      "all_knee_0p8_to_4a0_bias_dex": 0.0143,
+      "all_knee_underprediction_pct": 3.3,
+      "bulge_spiral_knee_0p8_to_4a0_bias_dex": 0.0245,
+      "bulge_spiral_knee_underprediction_pct": 5.8,
+      "sparc_fitted_a0_m_s2": 1.1603e-10,
+      "Q2_QUMOND_fixed_a0_1e_minus27_s_minus2": 29.33,
+      "Q2_QUMOND_fitted_a0_1e_minus27_s_minus2": 29.95,
+      "Cassini_tension_sigma_fixed_a0": 8.78,
+      "Cassini_tension_sigma_fitted_a0": 8.98
+    },
+    {
+      "alpha": 2.0,
+      "sparc_2700_rms_fixed_a0_dex": 0.1533,
+      "sparc_286_gas_rms_fixed_a0_dex": 0.1451,
+      "all_knee_0p8_to_4a0_bias_dex": 0.1042,
+      "all_knee_underprediction_pct": 27.1,
+      "bulge_spiral_knee_0p8_to_4a0_bias_dex": 0.1134,
+      "bulge_spiral_knee_underprediction_pct": 29.8,
+      "sparc_fitted_a0_m_s2": 1.6312e-10,
+      "Q2_QUMOND_fixed_a0_1e_minus27_s_minus2": 12.08,
+      "Q2_QUMOND_fitted_a0_1e_minus27_s_minus2": 20.71,
+      "Cassini_tension_sigma_fixed_a0": 3.03,
+      "Cassini_tension_sigma_fitted_a0": 5.9
+    },
+    {
+      "alpha": 3.0,
+      "sparc_2700_rms_fixed_a0_dex": 0.1627,
+      "sparc_286_gas_rms_fixed_a0_dex": 0.1442,
+      "all_knee_0p8_to_4a0_bias_dex": 0.1287,
+      "all_knee_underprediction_pct": 34.5,
+      "bulge_spiral_knee_0p8_to_4a0_bias_dex": 0.137,
+      "bulge_spiral_knee_underprediction_pct": 37.1,
+      "sparc_fitted_a0_m_s2": 1.7355e-10,
+      "Q2_QUMOND_fixed_a0_1e_minus27_s_minus2": 6.05,
+      "Q2_QUMOND_fitted_a0_1e_minus27_s_minus2": 16.04,
+      "Cassini_tension_sigma_fixed_a0": 1.02,
+      "Cassini_tension_sigma_fitted_a0": 4.35
+    },
+    {
+      "alpha": 4.0,
+      "sparc_2700_rms_fixed_a0_dex": 0.1667,
+      "sparc_286_gas_rms_fixed_a0_dex": 0.1441,
+      "all_knee_0p8_to_4a0_bias_dex": 0.1387,
+      "all_knee_underprediction_pct": 37.6,
+      "bulge_spiral_knee_0p8_to_4a0_bias_dex": 0.1462,
+      "bulge_spiral_knee_underprediction_pct": 40.0,
+      "sparc_fitted_a0_m_s2": 1.772e-10,
+      "Q2_QUMOND_fixed_a0_1e_minus27_s_minus2": 3.26,
+      "Q2_QUMOND_fitted_a0_1e_minus27_s_minus2": 13.27,
+      "Cassini_tension_sigma_fixed_a0": 0.09,
+      "Cassini_tension_sigma_fitted_a0": 3.42
+    }
+  ],
+  "cislunar_saddle_off_axis_targeting_survival": {
+    "alpha1_gradual": {
+      "alpha": 1.0,
+      "finest_dx_m": 0.25,
+      "flyby_targeting_sweep": {
+        "miss_0.0m": {
+          "peak_2m_gradiometer_jump_pm_s2": 27.13,
+          "single_pass_SNR_at_5m_s": 22700.6
+        },
+        "miss_0.5m": {
+          "peak_2m_gradiometer_jump_pm_s2": 29.566,
+          "single_pass_SNR_at_5m_s": 24562.4
+        },
+        "miss_1.0m": {
+          "peak_2m_gradiometer_jump_pm_s2": 33.59,
+          "single_pass_SNR_at_5m_s": 27046.4
+        },
+        "miss_2.0m": {
+          "peak_2m_gradiometer_jump_pm_s2": 36.528,
+          "single_pass_SNR_at_5m_s": 29556.3
+        },
+        "miss_3.0m": {
+          "peak_2m_gradiometer_jump_pm_s2": 34.488,
+          "single_pass_SNR_at_5m_s": 29672.0
+        }
+      }
+    },
+    "alpha4_cassini_compatible_sharp": {
+      "alpha": 4.0,
+      "finest_dx_m": 0.25,
+      "flyby_targeting_sweep": {
+        "miss_0.0m": {
+          "peak_2m_gradiometer_jump_pm_s2": 7.613,
+          "single_pass_SNR_at_5m_s": 12116.0
+        },
+        "miss_0.5m": {
+          "peak_2m_gradiometer_jump_pm_s2": 10.072,
+          "single_pass_SNR_at_5m_s": 14161.3
+        },
+        "miss_1.0m": {
+          "peak_2m_gradiometer_jump_pm_s2": 14.141,
+          "single_pass_SNR_at_5m_s": 16203.5
+        },
+        "miss_2.0m": {
+          "peak_2m_gradiometer_jump_pm_s2": 17.158,
+          "single_pass_SNR_at_5m_s": 16637.0
+        },
+        "miss_3.0m": {
+          "peak_2m_gradiometer_jump_pm_s2": 15.204,
+          "single_pass_SNR_at_5m_s": 14421.7
+        }
+      }
+    }
+  },
+  "saturn_vs_cislunar_tidal_curvature_vainshtein_split": {
+    "saturn_transverse_tidal_s_minus2": 4.5049e-17,
+    "saturn_radial_tidal_2gamma_s_minus2": 9.0098e-17,
+    "cislunar_saddle_transverse_tidal_s_minus2": 2.3032e-11,
+    "cislunar_saddle_axial_tidal_2gamma_s_minus2": 4.6064e-11,
+    "like_for_like_curvature_ratio_saddle_over_saturn_x": 511263.8,
+    "axial_saddle_over_transverse_saturn_ratio_x": 1022527.6
+  }
+}

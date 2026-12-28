@@ -1,0 +1,21 @@
+{
+  "title": "Gas-Rich SPARC Rotation-Curve Constraints on Local Modified-Gravity Interpolations and 3D Gradiometry Modeling of the Earth-Sun Gravitational Saddle",
+  "upload_type": "software",
+  "description": "Reproducible gas-rich SPARC rotation-curve residual analyses, Cassini Q_2 vs. bulge-spiral interpolation pinch checks, and 4-level nested 3D AQUAL and QUMOND numerical gradiometry templates for the 258,809 km Earth-Sun cislunar gravitational saddle.",
+  "creators": [
+    {
+      "name": "Herbin, Timothy E.",
+      "affiliation": "Scuba Research Collective (ScubaRC)",
+      "orcid": "0009-0003-3707-1216"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SPARC rotation curves",
+    "modified gravity",
+    "AQUAL",
+    "QUMOND",
+    "gravitational saddle",
+    "gradiometry"
+  ]
+}
