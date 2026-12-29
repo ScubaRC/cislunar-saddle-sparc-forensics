@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Timothy E. Herbin / Scuba Research Collective (ScubaRC)
 /-!
 # Auxiliary Exact-Integer Algebraic Checks for Saddle Tidal Linearization and Curl Identities
 Checked in **Lean 4.34.1** (`-DwarningAsError=true`) with `#print axioms` verification.
